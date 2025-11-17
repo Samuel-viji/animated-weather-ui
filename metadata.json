@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini Animated Weather UI",
+  "description": "A modern, animated weather UI that dynamically changes its background based on real-time weather conditions fetched using the Gemini API. Features animations for clear, cloudy, and misty weather.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
